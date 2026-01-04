@@ -1,0 +1,36 @@
+# Personal settings
+.claude/settings.local.json
+
+# Video projects (templates only, not actual content)
+Ideas/
+In Progress/
+Uploaded/
+
+# Media files
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.psd
+*.ai
+
+# DaVinci Resolve
+*.drp
+*.dra
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node modules (if any scripts)
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
